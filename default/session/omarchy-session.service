@@ -6,7 +6,7 @@ ConditionEnvironment=WAYLAND_DISPLAY
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/omarchy-session watch
+ExecStart=/usr/bin/env omarchy-session watch
 Restart=on-failure
 RestartSec=5
 
