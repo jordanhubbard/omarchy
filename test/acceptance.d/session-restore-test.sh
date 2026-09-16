@@ -27,7 +27,7 @@ session() {
 }
 
 omarchy-menu summon system.session
-wait_until 'session menu shows its restore action' 15 screen_contains 'Reopen Saved Applications'
+wait_until 'session menu shows its restore action' 15 screen_contains 'Reopen Apps'
 screenshot success-session-menu
 omarchy-menu close
 XDG_DATA_HOME="$fixture/data" uwsm-app -- gtk-launch omarchy-session-fixture.desktop

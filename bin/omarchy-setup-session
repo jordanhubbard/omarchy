@@ -30,5 +30,5 @@ if [[ $action == '--enable' || $action == 'Enable' ]]; then
   echo 'Session restore enabled. Use System > Session to inspect or forget the saved desktop.'
 else
   systemctl --user disable --now omarchy-session.service
-  echo 'Session restore disabled. The saved desktop is kept until you choose Forget Saved Session.'
+  echo 'Session restore disabled. The saved desktop is kept until you choose Forget Session.'
 fi

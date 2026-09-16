@@ -109,19 +109,19 @@ def read_state():
       and isinstance(item.get("workspace"), dict) and isinstance(item["workspace"].get("id"), int)
       and item["workspace"]["id"] > 0]}
   if not isinstance(state, dict) or state.get("schema") != 2 or not isinstance(state.get("clients"), list):
-    raise ValueError("Unsupported saved session; choose Save Current Session to replace it")
+    raise ValueError("Unsupported saved session; choose Save Session to replace it")
   for record in state["clients"]:
     if (not isinstance(record, dict) or not isinstance(record.get("class"), str)
         or not isinstance(record.get("desktop_id"), str)
         or not isinstance(record.get("workspace"), int) or record["workspace"] <= 0):
-      raise ValueError("Invalid saved session; choose Save Current Session to replace it")
+      raise ValueError("Invalid saved session; choose Save Session to replace it")
   return state
 
 
 def restore():
   records = read_state()["clients"]
   if not records:
-    print("No saved applications. Choose Save Current Session first.")
+    print("No saved applications. Choose Save Session first.")
     return
   entries = desktop_entries()
   existing = {identity(c) for c in clients()}

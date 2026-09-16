@@ -43,9 +43,9 @@
 
   "system.session": {"icon":"󰁯","label":"Session","description":"Remember and reopen desktop applications"},
   "system.session.status": {"icon":"󰋼","label":"Saved Applications","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session status'"},
-  "system.session.save": {"icon":"󰆓","label":"Save Current Session","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session save'"},
-  "system.session.restore": {"icon":"󰁯","label":"Reopen Saved Applications","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session restore'"},
-  "system.session.forget": {"icon":"󰆴","label":"Forget Saved Session","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session forget'"},
+  "system.session.save": {"icon":"󰆓","label":"Save Session","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session save'"},
+  "system.session.restore": {"icon":"󰁯","label":"Reopen Apps","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session restore'"},
+  "system.session.forget": {"icon":"󰆴","label":"Forget Session","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-session forget'"},
   "setup.session": {"icon":"󰁯","label":"Session Restore","action":"omarchy-launch-floating-terminal-with-presentation omarchy-setup-session"},
 
   // Learn
