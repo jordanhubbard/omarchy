@@ -76,7 +76,11 @@ def save(automatic=False):
   entries = desktop_entries()
   records = []
   for client in clients():
+    if not isinstance(client, dict):
+      continue
     name = identity(client)
+    if not isinstance(name, str):
+      continue
     workspace = client.get("workspace", {}).get("id", 0)
     if name in {"quickshell", "org.quickshell", "org.omarchy.terminal"}:
       continue
@@ -169,7 +173,7 @@ def main():
     result = subprocess.run(["systemctl", "--user", "is-enabled", "--quiet", "omarchy-session.service"], capture_output=True)
     print("Reopen at login: " + ("enabled" if result.returncode == 0 else "disabled"))
     state = read_state()
-    print("Saved: " + state.get("saved_at", "no saved session"))
+    print("Saved: " + str(state.get("saved_at", "no saved session")))
     for record in state["clients"]:
       print(f"  {record['desktop_id']} — workspace {record['workspace']}")
     return
