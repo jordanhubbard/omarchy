@@ -120,6 +120,9 @@ def read_state():
 
 def restore():
   records = read_state()["clients"]
+  if not records:
+    print("No saved applications. Choose Save Current Session first.")
+    return
   entries = desktop_entries()
   existing = {identity(c) for c in clients()}
   launched = set()
@@ -129,7 +132,13 @@ def restore():
     name, desktop = record["class"], record["desktop_id"]
     # One launch per application. Browsers may restore their own windows;
     # never multiply those windows by replaying one launch for each old window.
-    if name in existing or desktop in launched or entries.get(name) != desktop:
+    if desktop in launched:
+      continue
+    if name in existing:
+      print(f"Already running: {desktop}")
+      continue
+    if entries.get(name) != desktop:
+      print(f"Skipped unavailable application: {desktop}")
       continue
     launched.add(desktop)
     try:
@@ -144,8 +153,11 @@ def restore():
           if re.fullmatch(r"0x[0-9a-fA-F]+", address):
             command("hyprctl", "dispatch", 'hl.dsp.window.move({ window = "address:' + address
                 + '", workspace = "' + str(record["workspace"]) + '", follow = false })')
+          print(f"Reopened {desktop} on workspace {record['workspace']}")
           break
         time.sleep(0.25)
+      else:
+        print(f"Launched {desktop}, but its window did not appear in time to place it.")
     except (subprocess.SubprocessError, OSError, ValueError) as error:
       print(f"Could not restore {desktop}: {error}", file=sys.stderr)
 
@@ -202,6 +214,8 @@ def main():
         print(f"Session snapshot skipped: {error}", file=sys.stderr, flush=True)
   elif args.action == "save":
     locked(save)
+    count = len({record["desktop_id"] for record in read_state()["clients"]})
+    print(f"Saved {count} supported application(s). Documents and terminal jobs are not saved.")
   elif args.action == "restore":
     locked(restore)
   elif args.action == "prepare-exit":
@@ -211,6 +225,7 @@ def main():
     (RUNTIME / "exiting").unlink(missing_ok=True)
   elif args.action == "forget":
     locked(lambda: (STATE / "last.json").unlink(missing_ok=True))
+    print("Saved session forgotten.")
 
 
 if __name__ == "__main__":
