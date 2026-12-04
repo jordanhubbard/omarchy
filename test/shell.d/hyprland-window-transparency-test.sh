@@ -210,6 +210,17 @@ if command -v script >/dev/null; then
   else
     skip "foot terminals retint without the kernel's children list: pid $missing_pid exists"
   fi
+  # FreeBSD has no /proc fd links by default. Keep the real ps and pty: only
+  # make readlink unavailable, so this checks that OSC reaches the terminal.
+  printf '#!/bin/bash\nexit 1\n' >"$tmpdir/foot-bin/readlink"
+  chmod +x "$tmpdir/foot-bin/readlink"
+  printf 'background = "#304050"\nforeground = "#ffffff"\n' >"$foot_theme/colors.toml"
+  set_foot
+  if ! grep -qF $'\e]11;[65]#304050' "$tmpdir/typescript"; then
+    kill "$script_pid" 2>/dev/null || true
+    fail "foot terminals retint without procfs fd links"
+  fi
+  pass "foot terminals retint without procfs fd links"
   kill "$script_pid" 2>/dev/null || true
 else
   skip "script is not installed"

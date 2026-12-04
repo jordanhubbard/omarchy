@@ -34,7 +34,13 @@ for foot_pid in $foot_pids; do
     child_pids=$(pgrep -P "$foot_pid")
   fi
   for child_pid in $child_pids; do
-    tty=$(readlink "/proc/$child_pid/fd/1" 2>/dev/null)
+    if ! tty=$(readlink "/proc/$child_pid/fd/1" 2>/dev/null); then
+      # FreeBSD exposes the controlling terminal through ps without requiring
+      # procfs. Keep the fd lookup first where it exists, including redirects.
+      tty=$(ps -p "$child_pid" -o tty= 2>/dev/null)
+      tty=${tty//[[:space:]]/}
+      [[ $tty =~ ^pts/[0-9]+$ ]] && tty="/dev/$tty"
+    fi
     if [[ $tty == /dev/pts/* ]]; then
       { printf '%s' "$foot_osc" >"$tty"; } 2>/dev/null || true
     fi

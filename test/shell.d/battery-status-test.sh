@@ -98,7 +98,13 @@ cat >"$hold_dir/bin/upower" <<'STUB'
 #!/bin/bash
 
 if [[ $1 == "-e" ]]; then
+  echo "/org/freedesktop/UPower/devices/line_power_AC"
   echo "/org/freedesktop/UPower/devices/battery_BAT0"
+  exit 0
+fi
+
+if [[ $1 == "-i" && $2 == */line_power_AC ]]; then
+  printf '  online:               %s\n' "${OMARCHY_TEST_AC_ONLINE:-yes}"
   exit 0
 fi
 
@@ -131,6 +137,19 @@ held_output=$(OMARCHY_POWER_SUPPLY_PATH="$hold_dir/power" PATH="$hold_dir/bin:$P
 grep -Fx $'percentage\t80%' <<<"$held_output" >/dev/null || fail "threshold percentage still displays as 80%"
 grep -Fx $'state\tholding' <<<"$held_output" >/dev/null || fail "idle charging at the threshold is holding"
 pass "battery status reports holding once the raw percentage reaches the threshold"
+
+# UPower also supplies AC state on systems without Linux power-supply files.
+mv "$hold_dir/power/ac" "$hold_dir/ac"
+upower_hold=$(OMARCHY_POWER_SUPPLY_PATH="$hold_dir/power" PATH="$hold_dir/bin:$PATH" "$ROOT/bin/omarchy-battery-status" --shell)
+grep -Fx $'state\tholding' <<<"$upower_hold" >/dev/null || fail "battery status uses UPower AC state without sysfs"
+upower_offline=$(OMARCHY_TEST_AC_ONLINE=no OMARCHY_POWER_SUPPLY_PATH="$hold_dir/power" PATH="$hold_dir/bin:$PATH" "$ROOT/bin/omarchy-battery-status" --shell)
+grep -Fx $'state\tcharging' <<<"$upower_offline" >/dev/null || fail "offline UPower AC does not create a charge hold"
+mv "$hold_dir/ac" "$hold_dir/power/ac"
+printf '0\n' >"$hold_dir/power/ac/online"
+sysfs_offline=$(OMARCHY_POWER_SUPPLY_PATH="$hold_dir/power" PATH="$hold_dir/bin:$PATH" "$ROOT/bin/omarchy-battery-status" --shell)
+grep -Fx $'state\tcharging' <<<"$sysfs_offline" >/dev/null || fail "a valid offline sysfs reading wins over stale UPower AC"
+printf '1\n' >"$hold_dir/power/ac/online"
+pass "battery status uses UPower AC only when sysfs has no reading"
 
 # Charging counts up to the charge limit, not to a full battery.
 printf '27800000\n' >"$hold_dir/power/BAT0/power_now"
