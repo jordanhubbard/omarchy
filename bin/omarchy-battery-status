@@ -41,6 +41,7 @@ format_duration() {
 # is a battery_ device too, and UPower marks it "power supply: no".
 battery=""
 battery_info=""
+power_devices=$(upower -e 2>/dev/null) || power_devices=""
 while read -r candidate; do
   [[ -n $candidate ]] || continue
   candidate_info=$(upower -i "$candidate" 2>/dev/null) || continue
@@ -49,7 +50,7 @@ while read -r candidate; do
     battery_info=$candidate_info
     break
   fi
-done < <(upower -e 2>/dev/null | grep '/battery_')
+done < <(grep '/battery_' <<<"$power_devices")
 [[ -z $battery ]] && exit 0
 
 percentage=$(awk '/percentage/ { print int($2); exit }' <<<"$battery_info")
@@ -119,16 +120,33 @@ minutes_remaining=$(awk \
 time_remaining=$(format_duration "$minutes_remaining")
 
 ac_online=false
+ac_online_known=false
 for supply in "$power_supply_path"/*; do
   [[ -r $supply/type ]] || continue
   [[ $(<"$supply/type") == "Mains" ]] || continue
   [[ -r $supply/online ]] || continue
 
-  if [[ $(<"$supply/online") == "1" ]]; then
+  mains_online=$(<"$supply/online")
+  [[ $mains_online == "0" || $mains_online == "1" ]] || continue
+  ac_online_known=true
+  if [[ $mains_online == "1" ]]; then
     ac_online=true
     break
   fi
 done
+
+# FreeBSD and systems without readable sysfs supplies still expose line power
+# through UPower. Keep valid kernel readings ahead of its cached AC state.
+if [[ $ac_online_known == "false" ]]; then
+  while read -r supply; do
+    [[ -n $supply ]] || continue
+    supply_info=$(upower -i "$supply" 2>/dev/null) || continue
+    if grep -qE '^[[:space:]]*online:[[:space:]]+yes([[:space:]]|$)' <<<"$supply_info"; then
+      ac_online=true
+      break
+    fi
+  done < <(grep '/line_power_' <<<"$power_devices")
+fi
 
 charge_idle=false
 if awk -v rate="${power_rate_raw:-0}" 'BEGIN { if (rate < 0) rate = -rate; exit !(rate <= 0.2) }'; then
