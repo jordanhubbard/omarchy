@@ -1,0 +1,48 @@
+{
+  "base": "745271ccd293fc2e7a233b269004a9926a5c6cb4",
+  "previous_owned": "19abafa0b12560a7946b1e37444d3e6b2fc9f755",
+  "selected_upstream": "1b37ae97a9c2f52ed8ad156182f6b6505175d10e",
+  "merged_index_tree": "15bcddb9de079fc7eb5cc81d7a2b6c8c0dee88c0",
+  "upstream_changed_paths": 2223,
+  "owned_changed_paths": 72,
+  "overlap": [
+    "bin/omarchy",
+    "bin/omarchy-hw-platform",
+    "bin/omarchy-system",
+    "default/i18n/en/menu.json",
+    "default/i18n/en/shell.json",
+    "default/omarchy/omarchy-menu.jsonc",
+    "manual/03-coming-from-mac-or-windows.md",
+    "test/shell.d/config-test.sh",
+    "test/shell.d/hw-platform-test.sh",
+    "test/shell.d/system-power-test.sh"
+  ],
+  "upstream_bytes_modes_and_deletions_exact_outside_owned_delta": true,
+  "upstream_preservation_failures": [],
+  "owned_bytes_modes_and_deletions_exact_outside_upstream_delta": true,
+  "owned_preservation_failures": [],
+  "native_qualification": false,
+  "schema": "daemonarchy/upstream-import-audit@2",
+  "observed": "2026-12-07T03:52:37.337433+00:00",
+  "upstream_reference": "https://github.com/omacom/omarchy/releases/tag/v4.6.0",
+  "native_build_and_runtime_qualified": false,
+  "release_qualified": false,
+  "manual_conflict_resolutions": {
+    "bin/omarchy-system": "Preserve owned bounded best-effort prepare-exit before closing applications and cancel-exit on rejection; retain final upstream shutdown cover, browser-prewarm shutdown and failure cleanup.",
+    "default/i18n/en/shell.json": "Retain both owned backup labels and final upstream dock labels; JSON parses."
+  },
+  "automatic_overlap_review": "Router retains backup/dots/session groups; platform detection retains BSD architecture aliases and tests; menu/catalogue retains owned routes plus upstream additions; config test retains literal source/symlink installation checks; manual retains owned continuity links; power tests retain preparation/cancellation assertions and final cover assertions.",
+  "focused_controls": {
+    "hw-platform": "exit0",
+    "system-power": "exit0 with normal runner PATH; original missing-PATH failure preserved",
+    "i18n": "exit0",
+    "config": "exit1 against local companion 48ef7f361e784f0116fcc4970c5bf093784771ad; reports missing Arch package install rules; companion mismatch requires focused review",
+    "cli": "exit1 at generated-theme background because host ImageMagick cannot resolve packaged omarchy font; passing prefix and full failure output retained"
+  },
+  "whitespace": "Four git diff --check diagnostics are verbatim upstream paths: manual/lt/06-themes.md, manual/lv/22-guis.md, test/shell.d/game-vibes-studio-test.sh, test/shell.d/update-sequence-test.sh. Upstream bytes retained.",
+  "pending": [
+    "Resolve companion/font control context with focused diagnostics; do not infer full-suite or native acceptance.",
+    "Apply and review FreeBSD port adaptations against final source.",
+    "Rebuild changed native package per architecture and qualify desktop, required regression/security/product gates before final image signing/publication."
+  ]
+}
