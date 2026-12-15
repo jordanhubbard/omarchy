@@ -1,0 +1,133 @@
+{
+  "format": 1,
+  "purpose": "Exact recovery data for quiescent managed workspaces; no implementation integration claim",
+  "host": "sparky",
+  "repository": "jordanhubbard/omarchy",
+  "bundle_sha256": "515cdd2846ff3aa58c657e2796b70150da858b8bcd8bdc439dbe18e5323ad413",
+  "contexts": [
+    {
+      "identity": "fdc694e6990c",
+      "head": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "index_sha256": "2590ce1fd87d771ec625ba0524ff374203a0ac4bfee8ef1c4eabfd1d6ff5c4d1",
+      "index_tree": "53030e6157e49586c90d3dbb1faaeca06345a6df",
+      "working_tree": "23c34d9b07c25aed7e1fe2aefa33f8b39bd3430a",
+      "status_z": "?? _build/.litai/perf/9d8fab38370a4fe2b4408d5e9adcebfa.jsonl\u0000",
+      "head_publicly_retained": true,
+      "index_public_commit": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "_build/.litai/perf/9d8fab38370a4fe2b4408d5e9adcebfa.jsonl",
+          "mode": "100644",
+          "blob": "608075b8fbcf1953c3dd128c9756d8274d37b1fc",
+          "sha256": "629cfe10c5c29ebec444e97008090fe317339f9a92b38b20333cc5bd419e9a5b",
+          "size": 392
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "0c844de3ff97d27452f69684bca83a5c970b1938",
+      "local_refs": [
+        {
+          "ref": "refs/heads/archive/profile-sync-20260915",
+          "oid": "7246a7e5846344bf913e7f8c310db9502e4b79f3",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/archive/quattro-20260915",
+          "oid": "f7fbd2b87a4dbaa2f2078365977a18f75a6082a0",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/archive/session-saver-20260915",
+          "oid": "2f55f2a2e26e0059caf42a78ef4220b66b34ca69",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/fix/foot-theme-without-procfs-20261204",
+          "oid": "f3f1d085acc5a2f1140381c5b69e35366a943461",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/fix/i18n-watch-publication",
+          "oid": "443f346ca682c1d606ad2e0e7f7d5802d3a17174",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/fix/security-environment-wait",
+          "oid": "f52f12fcdbb1e92deebe43f1dcc36bd1d97239da",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/fix/tmux-theme-environment-observer",
+          "oid": "29aa1f03101390c92ffc761fe0a2ca32b5007cdb",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/improve/session-restore",
+          "oid": "51d821ada0d8ec309480a1a0a71b7ea80256b1a2",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/sparky/fdc694e6990c/local/30845454443fd460"
+        },
+        {
+          "ref": "refs/heads/main",
+          "oid": "9a8aad4c389194597316886576db3e0c84a31b5f",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/quattro",
+          "oid": "9a8aad4c389194597316886576db3e0c84a31b5f",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/release/1.6",
+          "oid": "9a8aad4c389194597316886576db3e0c84a31b5f",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/submit/backup-recovery",
+          "oid": "fa8c201d7d1712faba567cd8e8f16602211525c0",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/sync/daemonarchy-20261118",
+          "oid": "853c91cea133c203fe199329b85278dc213ccf9c",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/sync/daemonarchy-20261119",
+          "oid": "6ae614987bc14a2a5e0e42cf2f9153b359653881",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/sync/omarchy-460rc1-20261126",
+          "oid": "1fae8ac7713369857246d13515e1ee3467b37301",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/sync/omarchy-quattro-20261124-evening",
+          "oid": "cb124aea8795f796ed04257d11099ea06b993add",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/work/16-tip-sync",
+          "oid": "ef8001dd1c60b639bdfefca3e370a7d8c5e73118",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/work/16-upstream-20261113",
+          "oid": "e8c7a0a6460a8aeca41726600d1f567b9e99a8a0",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/work/sync-450",
+          "oid": "2cf57816486129371445749883656975aadf2825",
+          "publicly_retained": true
+        }
+      ]
+    }
+  ],
+  "new_refs": [
+    "refs/recovery/sparky/fdc694e6990c/working",
+    "refs/recovery/sparky/fdc694e6990c/local/30845454443fd460"
+  ]
+}
