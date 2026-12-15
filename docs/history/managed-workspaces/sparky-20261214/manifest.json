@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "purpose": "Exact recovery data for quiescent managed workspaces; no implementation integration claim",
+  "host": "sparky",
+  "repository": "jordanhubbard/omarchy",
+  "bundle_sha256": "91ce035aa8675db43a5a729a77458d35e61ad912b4bd6abeadb57af11d31556d",
+  "contexts": [
+    {
+      "identity": "38cea7a2dac9",
+      "head": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "index_sha256": "e5b571073fd178cc7ca8fa8fe8f44194d4a7cadf4c5c62a0b66022d2660ef5d3",
+      "index_tree": "53030e6157e49586c90d3dbb1faaeca06345a6df",
+      "working_tree": "e146b8edfa0e1e2472e6261e6e558ac487a89960",
+      "status_z": "?? _build/.litai/perf/d03e7a528a804ec0b2b2e4969a0bcf09.jsonl\u0000",
+      "head_publicly_retained": true,
+      "index_public_commit": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "_build/.litai/perf/d03e7a528a804ec0b2b2e4969a0bcf09.jsonl",
+          "mode": "100644",
+          "blob": "6a19eb800b0ab0cd18a6d7da894fa5a5516a423b",
+          "sha256": "63a43ae1b3b60d00f98bbaca79e19e3b98baefdbacbc473e7be81306b769b855",
+          "size": 407
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "2abca901fe6546a2fad59203d578e374a106fd43"
+    },
+    {
+      "identity": "3273de717b00",
+      "head": "cb124aea8795f796ed04257d11099ea06b993add",
+      "index_sha256": "40ad956507e466b6ef9fcb55ea1b1e7a38498d8f089b147003cf6f37fb0eeda8",
+      "index_tree": "4ce8fbaea406c6a3f6bc67be15411eac611b85b4",
+      "working_tree": "4ce8fbaea406c6a3f6bc67be15411eac611b85b4",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "cb124aea8795f796ed04257d11099ea06b993add",
+      "working_public_commit": "cb124aea8795f796ed04257d11099ea06b993add",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "cdba3d74bbfd",
+      "head": "e8c7a0a6460a8aeca41726600d1f567b9e99a8a0",
+      "index_sha256": "97a1862d793f5a22f585690e7bfdc1579388a499ae7005de8fd0e5d7cda2247f",
+      "index_tree": "ca2b638a94774d2095acc06b4603fdb32afeb561",
+      "working_tree": "ca2b638a94774d2095acc06b4603fdb32afeb561",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "eb1bae39bc2a2170c052548669e53db6775e521e",
+      "working_public_commit": "eb1bae39bc2a2170c052548669e53db6775e521e",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "1439493f7548",
+      "head": "74a67e9cbc1052674e1e2ae37eeefa358157079e",
+      "index_sha256": "c100e43393147b1b860841ef26519eea3b7fbc30fdc8c36a6862588db2613637",
+      "index_tree": "f7195a05afd060fceb83179b061e6b33b7555048",
+      "working_tree": "f7195a05afd060fceb83179b061e6b33b7555048",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "74a67e9cbc1052674e1e2ae37eeefa358157079e",
+      "working_public_commit": "74a67e9cbc1052674e1e2ae37eeefa358157079e",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "6b98226e1d97",
+      "head": "d027578ee4d5d413d510b6e527545d15f5b4c667",
+      "index_sha256": "a4e07b20c91d3547653a65e62bb8a3fd68405dd3cc3b8d03f3ef2da08ee6d31d",
+      "index_tree": "dce1054af5efbb1fc533dbd1a804d65ece05f9da",
+      "working_tree": "dce1054af5efbb1fc533dbd1a804d65ece05f9da",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "d027578ee4d5d413d510b6e527545d15f5b4c667",
+      "working_public_commit": "d027578ee4d5d413d510b6e527545d15f5b4c667",
+      "files": [],
+      "deleted": []
+    }
+  ],
+  "new_refs": [
+    "refs/recovery/sparky/38cea7a2dac9/working"
+  ]
+}
