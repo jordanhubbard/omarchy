@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "purpose": "Exact recovery data for quiescent managed workspaces; no implementation integration claim",
+  "host": "sparky",
+  "repository": "jordanhubbard/omarchy",
+  "bundle_sha256": "17d256c4b77f4034aae2df094c77bc20a5d05e8fedf463166d8bd720a31c0631",
+  "contexts": [
+    {
+      "identity": "c3c37c11fdbd",
+      "head": "443f346ca682c1d606ad2e0e7f7d5802d3a17174",
+      "index_sha256": "c1958fb238d591ab7e25e79ee8f9474be3a7273f9c552ac57956f8f03686b5f3",
+      "index_tree": "cea4cd2099c058935e32c873488b5d9fb583da71",
+      "working_tree": "cea4cd2099c058935e32c873488b5d9fb583da71",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "443f346ca682c1d606ad2e0e7f7d5802d3a17174",
+      "working_public_commit": "443f346ca682c1d606ad2e0e7f7d5802d3a17174",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "61291c405085",
+      "head": "f52f12fcdbb1e92deebe43f1dcc36bd1d97239da",
+      "index_sha256": "5fa3c12753e846205bcb27149b0ddae9c060c3959f840e8536352de93402c62f",
+      "index_tree": "ba3c0e287856238159b0afc8febcb6c2eaf0688c",
+      "working_tree": "ba3c0e287856238159b0afc8febcb6c2eaf0688c",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "41877e5b7c9beba36c57e58b9605a7a6d1104149",
+      "working_public_commit": "41877e5b7c9beba36c57e58b9605a7a6d1104149",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "6cd472125abc",
+      "head": "e8c7a0a6460a8aeca41726600d1f567b9e99a8a0",
+      "index_sha256": "97a1862d793f5a22f585690e7bfdc1579388a499ae7005de8fd0e5d7cda2247f",
+      "index_tree": "ca2b638a94774d2095acc06b4603fdb32afeb561",
+      "working_tree": "ca2b638a94774d2095acc06b4603fdb32afeb561",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "eb1bae39bc2a2170c052548669e53db6775e521e",
+      "working_public_commit": "eb1bae39bc2a2170c052548669e53db6775e521e",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "f790ae86db20",
+      "head": "74a67e9cbc1052674e1e2ae37eeefa358157079e",
+      "index_sha256": "c100e43393147b1b860841ef26519eea3b7fbc30fdc8c36a6862588db2613637",
+      "index_tree": "f7195a05afd060fceb83179b061e6b33b7555048",
+      "working_tree": "f7195a05afd060fceb83179b061e6b33b7555048",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "74a67e9cbc1052674e1e2ae37eeefa358157079e",
+      "working_public_commit": "74a67e9cbc1052674e1e2ae37eeefa358157079e",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "ef0fae297c4d",
+      "head": "d027578ee4d5d413d510b6e527545d15f5b4c667",
+      "index_sha256": "a4e07b20c91d3547653a65e62bb8a3fd68405dd3cc3b8d03f3ef2da08ee6d31d",
+      "index_tree": "dce1054af5efbb1fc533dbd1a804d65ece05f9da",
+      "working_tree": "dce1054af5efbb1fc533dbd1a804d65ece05f9da",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "d027578ee4d5d413d510b6e527545d15f5b4c667",
+      "working_public_commit": "d027578ee4d5d413d510b6e527545d15f5b4c667",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "258927329011",
+      "head": "f3f1d085acc5a2f1140381c5b69e35366a943461",
+      "index_sha256": "8ffef9e76053db6fb76fe24d6c48ea3361c8a995ae658109095627beedac4e27",
+      "index_tree": "4a0c4f1f97ceca3f314d45e1149c31150f2a5b10",
+      "working_tree": "4a0c4f1f97ceca3f314d45e1149c31150f2a5b10",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "f3f1d085acc5a2f1140381c5b69e35366a943461",
+      "working_public_commit": "f3f1d085acc5a2f1140381c5b69e35366a943461",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "8c93d6217c32",
+      "head": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "index_sha256": "e5b571073fd178cc7ca8fa8fe8f44194d4a7cadf4c5c62a0b66022d2660ef5d3",
+      "index_tree": "53030e6157e49586c90d3dbb1faaeca06345a6df",
+      "working_tree": "e146b8edfa0e1e2472e6261e6e558ac487a89960",
+      "status_z": "?? _build/.litai/perf/d03e7a528a804ec0b2b2e4969a0bcf09.jsonl\u0000",
+      "head_publicly_retained": true,
+      "index_public_commit": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "_build/.litai/perf/d03e7a528a804ec0b2b2e4969a0bcf09.jsonl",
+          "mode": "100644",
+          "blob": "6a19eb800b0ab0cd18a6d7da894fa5a5516a423b",
+          "sha256": "63a43ae1b3b60d00f98bbaca79e19e3b98baefdbacbc473e7be81306b769b855",
+          "size": 407
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "4dcfa1b6f1e8bdd498b826979f5c2ee05551008e"
+    },
+    {
+      "identity": "111f0586eaa6",
+      "head": "2cf57816486129371445749883656975aadf2825",
+      "index_sha256": "9e8ea979d312e3c6716948dd19f1972d5b268afaae28f3478fcf40007e40f00d",
+      "index_tree": "b52abc26b9040c84d0c5597acbed90c3fe93e506",
+      "working_tree": "b52abc26b9040c84d0c5597acbed90c3fe93e506",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "2cf57816486129371445749883656975aadf2825",
+      "working_public_commit": "2cf57816486129371445749883656975aadf2825",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "6a6b4389b2ab",
+      "head": "1fae8ac7713369857246d13515e1ee3467b37301",
+      "index_sha256": "deec3fb6e11405dc217438c48b373114f171392db1de986d50c2182dfbe0c781",
+      "index_tree": "b36798b08ff0b918c683bc8392a1171425772993",
+      "working_tree": "b36798b08ff0b918c683bc8392a1171425772993",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "19abafa0b12560a7946b1e37444d3e6b2fc9f755",
+      "working_public_commit": "19abafa0b12560a7946b1e37444d3e6b2fc9f755",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "327e3a30fddd",
+      "head": "cb124aea8795f796ed04257d11099ea06b993add",
+      "index_sha256": "40ad956507e466b6ef9fcb55ea1b1e7a38498d8f089b147003cf6f37fb0eeda8",
+      "index_tree": "4ce8fbaea406c6a3f6bc67be15411eac611b85b4",
+      "working_tree": "4ce8fbaea406c6a3f6bc67be15411eac611b85b4",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "cb124aea8795f796ed04257d11099ea06b993add",
+      "working_public_commit": "cb124aea8795f796ed04257d11099ea06b993add",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "9ab19c510827",
+      "head": "29aa1f03101390c92ffc761fe0a2ca32b5007cdb",
+      "index_sha256": "df55d7a11f2b4de322cd59d238cc015c1f2a56d239258c176b1e18ca8470418c",
+      "index_tree": "53030e6157e49586c90d3dbb1faaeca06345a6df",
+      "working_tree": "53030e6157e49586c90d3dbb1faaeca06345a6df",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "working_public_commit": "9a8aad4c389194597316886576db3e0c84a31b5f",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "fd858b99a182",
+      "head": "853c91cea133c203fe199329b85278dc213ccf9c",
+      "index_sha256": "eae17d69fb0ec0ba66336fc79379d1b666a4e54f5754e72aaad0c51ffa584874",
+      "index_tree": "779b5ad0490ab1804ad115bf5c07d1fca8470b9b",
+      "working_tree": "779b5ad0490ab1804ad115bf5c07d1fca8470b9b",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "853c91cea133c203fe199329b85278dc213ccf9c",
+      "working_public_commit": "853c91cea133c203fe199329b85278dc213ccf9c",
+      "files": [],
+      "deleted": []
+    },
+    {
+      "identity": "3e0c785961c2",
+      "head": "6ae614987bc14a2a5e0e42cf2f9153b359653881",
+      "index_sha256": "460b636b330371d8c0a9ef1600468ff649cfd2a34731dbe4629e0d2b1f252e72",
+      "index_tree": "adb1859c53ee5e884647fc92eb85931644a61162",
+      "working_tree": "adb1859c53ee5e884647fc92eb85931644a61162",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "0640b8c1c761fd962298907712596c1197c13a29",
+      "working_public_commit": "0640b8c1c761fd962298907712596c1197c13a29",
+      "files": [],
+      "deleted": []
+    }
+  ],
+  "new_refs": [
+    "refs/recovery/sparky/8c93d6217c32/working"
+  ]
+}
